@@ -17,7 +17,7 @@ export default function RootLayout() {
   const [status, setStatus] = useState<string>('Is Not Rooted or Jailbroken')
 
   useEffect(() => {
-    if (!JailMonkey.isJailBroken()) {
+    if (JailMonkey.isJailBroken()) {
       setTimeout(() => {
         setStatus('Is Rooted or Jailbroken')
         ExitModule.closeApp();
