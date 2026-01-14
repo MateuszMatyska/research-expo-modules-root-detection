@@ -1,0 +1,14 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/mateusz.matyska/Projects/research-expo-modules-root-detection/modules/exit-module/android/src/main/AndroidManifest.xml:1:1-2:12
+INJECTED from /Users/mateusz.matyska/Projects/research-expo-modules-root-detection/modules/exit-module/android/src/main/AndroidManifest.xml:1:1-2:12
+	package
+		INJECTED from /Users/mateusz.matyska/Projects/research-expo-modules-root-detection/modules/exit-module/android/src/main/AndroidManifest.xml
+uses-sdk
+INJECTED from /Users/mateusz.matyska/Projects/research-expo-modules-root-detection/modules/exit-module/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/mateusz.matyska/Projects/research-expo-modules-root-detection/modules/exit-module/android/src/main/AndroidManifest.xml
+INJECTED from /Users/mateusz.matyska/Projects/research-expo-modules-root-detection/modules/exit-module/android/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/mateusz.matyska/Projects/research-expo-modules-root-detection/modules/exit-module/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/mateusz.matyska/Projects/research-expo-modules-root-detection/modules/exit-module/android/src/main/AndroidManifest.xml

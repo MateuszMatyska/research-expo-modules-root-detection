@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["ExitModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.exitmodule.ExitModule"]
+  }
+}

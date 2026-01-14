@@ -5,10 +5,12 @@ import { HapticTab } from '@/components/haptic-tab';
 import { IconSymbol } from '@/components/ui/icon-symbol';
 import { Colors } from '@/constants/theme';
 import { useColorScheme } from '@/hooks/use-color-scheme';
+import { useLocalSearchParams } from 'expo-router/build/hooks';
 
 export default function TabLayout() {
   const colorScheme = useColorScheme();
-
+  const params = useLocalSearchParams();
+  
   return (
     <Tabs
       screenOptions={{
@@ -22,6 +24,7 @@ export default function TabLayout() {
           title: 'Home',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
         }}
+        initialParams={params}
       />
       <Tabs.Screen
         name="explore"
